@@ -1,0 +1,40 @@
+<!DOCTYPE html>  
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Blood Inventory - Donor Info</title>
+  <link rel="stylesheet" href="viewUnits.css">
+</head>
+<body id="donorView">
+  <h1>Blood Inventory - Donor Info</h1>
+  <section class="section-block">
+    <h2>Donor Info</h2>
+    <!-- Search Bar at the Top -->
+    <input type="text" id="searchInput" placeholder="Search..." />
+
+    <table class="data-table" id="donorTable">
+      <thead id="donorTableHead">
+        <tr>
+          <th>Donor ID</th>
+          <th>Name</th>
+          <th>Blood Type</th>
+        </tr>
+      </thead>
+      <tbody id="donorTableBody">
+        <tr>
+          <td>D001</td>
+          <td>Maria Santos</td>
+          <td>A+</td>
+        </tr>
+        <tr>
+          <td>D002</td>
+          <td>Carlos Reyes</td>
+          <td>O-</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+  <script src="viewUnits.js"></script>
+</body>
+</html>

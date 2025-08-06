@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Blood Inventory - Collected Units</title>
+  <link rel="stylesheet" href="viewUnits.css">
+</head>
+<body id="collectedView">
+  <h1>Blood Inventory - Collected Units</h1>
+  <section class="section-block">
+    <h2>Collected Units</h2>
+    <!-- Search Bar at the Top -->
+    <input type="text" id="searchInput" placeholder="Search..." />
+
+    <table class="data-table" id="collectedTable">
+      <thead id="collectedTableHead">
+        <tr>
+          <th>Unit ID</th>
+          <th>Blood Type</th>
+          <th>Date Collected</th>
+        </tr>
+      </thead>
+      <tbody id="collectedTableBody">
+        <tr>
+          <td>CU001</td>
+          <td>A+</td>
+          <td>2025-08-01</td>
+        </tr>
+        <tr>
+          <td>CU002</td>
+          <td>O-</td>
+          <td>2025-08-02</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+  <script src="viewUnits.js"></script>    
+</body>
+</html>
